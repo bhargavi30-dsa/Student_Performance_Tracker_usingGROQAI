@@ -5,7 +5,7 @@ from students import Student
 conn=create_connection()
 create_table(conn)
 
-#menu using string methods
+#menu 
 def show_details():
     print("===== Student Performance Tracker =====")
     print("1. Add Student")
@@ -25,15 +25,33 @@ while True:
         subject = input("Enter Subject: ")
         marks = int(input("Enter Marks: "))
         attendance = int(input("Enter Attendance: "))
-        insert_values(conn, roll_no, name, subject, marks, attendance)
+        student=Student(roll_no,name,subject,marks,attendance)
+        #passing the variables to database through class
+        insert_values(conn, student.roll_no, student.name, student.subject,student.marks, student.attendance)
     elif choice=="2":
-        roll_no = input("Enter Roll No: ")
         rows = fetch_details(conn)
+        for row in rows:
+            student=Student(row[0],row[1],row[2],row[3],row[4])
+            print(student.get_details())
     elif choice=="3":
         roll_no = input("Enter Roll No: ")
         subject = input("Enter Subject: ")
         new_marks = int(input("Enter New Marks: "))
-        update_marks(conn, roll_no, subject, new_marks)
+        fetch_student=get_student_by_roll_no(conn,roll_no)
+        student=Student(
+            fetch_student[0],
+            fetch_student[1],
+            fetch_student[2],
+            fetch_student[3],
+            fetch_student[4]
+        )
+        #calling update marks function of class
+        student.update_marks(subject,new_marks)
+        #saving the updated version by calling update marks function of database
+        update_marks(conn, roll_no, subject,new_marks)
+        print("After Modification:")
+        #calling get_details function of class,details will be displayed using temporary working memory which is object in this case and the data kills if the program stops
+        print(student.get_details())
     elif choice=="4":
         roll_no = input("Enter Roll No: ")
         student_data = get_student_by_roll_no(conn, roll_no)
@@ -53,7 +71,8 @@ while True:
 )
         print(recommendation)
     elif choice=="5":
-        print("Thank you!")     
+        print("Thank you!")  
+        break   
     else:
         print("Invalid Choice")  
                      

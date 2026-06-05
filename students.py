@@ -6,8 +6,9 @@ class Student:
         self.subject=subject
         self.marks=marks
         self.attendance=attendance
+       
       
-#creating get details method to display the student details
+#creating get details function to display the student details
     def get_details(self):
       return f"Roll_no: {self.roll_no} | Name: {self.name} | Subject: {self.subject} | marks: {self.marks} | attendance: {self.attendance}"
     
@@ -19,9 +20,7 @@ class Student:
         return "You\'re improving"
         
 #updating marks method
-    def update_marks(self,new_marks,updated_subject):
+    def update_marks(self,updated_subject,new_marks):
      self.marks=new_marks
      self.subject=updated_subject
      return f"Marks of {updated_subject} is updated successfully"          
-
-
