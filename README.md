@@ -67,9 +67,7 @@ Enter Name: Bhargavi Yaganti
 Enter Subject: Maths
 Enter Marks: 90
 Enter Attendance: 89
-
-**Data inserted successfully**
-
+Data inserted successfully
 ===== Student Performance Tracker =====
 1. Add Student
 2. View All Students
@@ -79,13 +77,11 @@ Enter Attendance: 89
 ========================================
 What operation you want to perform,choose it.1
 Enter Roll No: IT2312
-Enter Name: Mahi Jud
+Enter Name: Mahi Yahi
 Enter Subject: Science
-Enter Marks: 50
+Enter Marks: 56
 Enter Attendance: 78
-
-**Data inserted successfully**
-
+Data inserted successfully
 ===== Student Performance Tracker =====
 1. Add Student
 2. View All Students
@@ -94,11 +90,10 @@ Enter Attendance: 78
 5. Exit
 ========================================
 What operation you want to perform,choose it.2
-Enter Roll No: IT23005
-
-**('IT23005', 'Bhargavi Yaganti', 'Maths', 90, 89)
-('IT2312', 'Mahi Jud', 'Science', 50, 78)**
-
+('IT23005', 'Bhargavi Yaganti', 'Maths', 90, 89)
+('IT2312', 'Mahi Yahi', 'Science', 56, 78)
+Roll_no: IT23005 | Name: Bhargavi Yaganti | Subject: Maths | marks: 90 | attendance: 89
+Roll_no: IT2312 | Name: Mahi Yahi | Subject: Science | marks: 56 | attendance: 78
 ===== Student Performance Tracker =====
 1. Add Student
 2. View All Students
@@ -109,10 +104,10 @@ Enter Roll No: IT23005
 What operation you want to perform,choose it.3
 Enter Roll No: IT2312
 Enter Subject: Science
-Enter New Marks: 45
-
-**Marks updated successfully**
-
+Enter New Marks: 50
+Marks updated successfully
+After Modification:
+Roll_no: IT2312 | Name: Mahi Yahi | Subject: Science | marks: 50 | attendance: 78
 ===== Student Performance Tracker =====
 1. Add Student
 2. View All Students
@@ -125,27 +120,20 @@ Enter Roll No: IT2312
 API key loaded successfully
 Sending request to Groq...
 Response received!
-It seems like Mahi Jud is facing a couple of challenges. 
+It seems like Mahi Yahi is facing a bit of a challenge. Scoring 50 in Science suggests she may be struggling with the subject, and 78% attendance is relatively low.
 
-Firstly, a score of 45 in Science might indicate that she's having some difficulty with the subject. To improve her score, here are a few suggestions:
+To improve, I would suggest the following:
 
-1. **Seek extra help**: Encourage Mahi to talk to her Science teacher about her struggles and ask for extra guidance or tutoring. The teacher may be able to provide additional support or recommend resources to help her better understand the material.
-2. **Review and practice**: Suggest that Mahi reviews her notes and textbooks regularly, and practices solving problems or past exams to reinforce her understanding of the subject.
-3. **Form a study group**: Studying with classmates can be a great way to learn from one another, share notes, and stay motivated. Perhaps Mahi could join or form a study group with her peers.
+1. **Attend classes regularly**: Mahi should aim to attend classes every day to catch up on any missed material and participate in discussions.
+2. **Seek help from the teacher**: She should talk to her Science teacher about her struggles and ask for extra help or guidance. The teacher may be able to provide additional resources or one-on-one support.
+3. **Practice and review regularly**: Mahi should set aside dedicated time each day to review her Science notes, practice problems, and past exams. Consistency is key to improving understanding and retaining information.
+4. **Identify areas of difficulty**: She should try to identify specific topics or concepts in Science that she's struggling with and focus her efforts on improving those areas.
+5. **Consider tutoring or study groups**: If Mahi is still struggling, she may want to consider seeking help from a tutor or joining a study group to get additional support and motivation.
 
-Regarding her attendance, 78% is a relatively low percentage. Regular attendance is crucial for academic success, as it allows students to:
+It's also important to note that improvement takes time and effort. Mahi should be patient, stay positive, and celebrate small victories along the way.
 
-1. **Stay engaged with the material**: Being present in class helps students stay engaged with the subject matter and participate in discussions.
-2. **Avoid missing important lessons**: Missing classes can lead to gaps in knowledge, making it harder to catch up later.
-3. **Develop good habits**: Regular attendance helps students develop good habits, such as time management and responsibility.
+What do you think? Is there anything specific you'd like to add or any concerns you have about Mahi's situation?
 
-To improve her attendance, you could encourage Mahi to:
-
-1. **Create a schedule**: Help her plan out her day, week, or month to ensure she has enough time for school and other activities.
-2. **Set reminders**: Suggest that she sets reminders or notifications to ensure she doesn't forget about upcoming classes or assignments.
-3. **Identify and address underlying issues**: If Mahi is struggling with attendance due to personal or family issues, it may be helpful to talk to a school counselor or administrator to see if there's any support available.
-
-By addressing both her academic and attendance challenges, Mahi can work towards improving her overall performance and achieving her goals.
 ===== Student Performance Tracker =====
 1. Add Student
 2. View All Students
@@ -154,17 +142,7 @@ By addressing both her academic and attendance challenges, Mahi can work towards
 5. Exit
 ========================================
 What operation you want to perform,choose it.5
-
 Thank you!
-
-===== Student Performance Tracker =====
-1. Add Student
-2. View All Students
-3. Update Marks
-4. Get AI Recommendation
-5. Exit
-========================================
-What operation you want to perform,choose it.
 
 ## 📚 What I Learned
 
